@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 760 46" width="760" height="46" role="img" aria-label="Embedded Systems and Firmware, Edge AI and TinyML, Rust C and Linux Development, IoT and Intelligent Automation, Building Real-World Engineering Solutions">
+  <path id="path0">
+    <animate id="d0" attributeName="d" begin="0s;d4.end" dur="3600ms" fill="remove" values="m0,23 h0 ; m0,23 h760 ; m0,23 h760 ; m0,23 h0" keyTimes="0;0.58;0.85;1" />
+  </path>
+  <text font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Ubuntu Mono', monospace" fill="#0284C7" font-size="19" font-weight="600" dominant-baseline="middle" x="50%" text-anchor="middle" letter-spacing="0.4">
+    <textPath xlink:href="#path0">&gt; Embedded Systems &amp; Firmware</textPath>
+  </text>
+
+  <path id="path1">
+    <animate id="d1" attributeName="d" begin="d0.end" dur="3600ms" fill="remove" values="m0,23 h0 ; m0,23 h760 ; m0,23 h760 ; m0,23 h0" keyTimes="0;0.58;0.85;1" />
+  </path>
+  <text font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Ubuntu Mono', monospace" fill="#0284C7" font-size="19" font-weight="600" dominant-baseline="middle" x="50%" text-anchor="middle" letter-spacing="0.4">
+    <textPath xlink:href="#path1">&gt; Edge AI &amp; TinyML</textPath>
+  </text>
+
+  <path id="path2">
+    <animate id="d2" attributeName="d" begin="d1.end" dur="3600ms" fill="remove" values="m0,23 h0 ; m0,23 h760 ; m0,23 h760 ; m0,23 h0" keyTimes="0;0.58;0.85;1" />
+  </path>
+  <text font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Ubuntu Mono', monospace" fill="#0284C7" font-size="19" font-weight="600" dominant-baseline="middle" x="50%" text-anchor="middle" letter-spacing="0.4">
+    <textPath xlink:href="#path2">&gt; Rust, C &amp; Linux Development</textPath>
+  </text>
+
+  <path id="path3">
+    <animate id="d3" attributeName="d" begin="d2.end" dur="3600ms" fill="remove" values="m0,23 h0 ; m0,23 h760 ; m0,23 h760 ; m0,23 h0" keyTimes="0;0.58;0.85;1" />
+  </path>
+  <text font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Ubuntu Mono', monospace" fill="#0284C7" font-size="19" font-weight="600" dominant-baseline="middle" x="50%" text-anchor="middle" letter-spacing="0.4">
+    <textPath xlink:href="#path3">&gt; IoT &amp; Intelligent Automation</textPath>
+  </text>
+
+  <path id="path4">
+    <animate id="d4" attributeName="d" begin="d3.end" dur="3600ms" fill="remove" values="m0,23 h0 ; m0,23 h760 ; m0,23 h760 ; m0,23 h0" keyTimes="0;0.58;0.85;1" />
+  </path>
+  <text font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Ubuntu Mono', monospace" fill="#0284C7" font-size="19" font-weight="600" dominant-baseline="middle" x="50%" text-anchor="middle" letter-spacing="0.4">
+    <textPath xlink:href="#path4">&gt; Building Real-World Engineering Solutions</textPath>
+  </text>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 84" width="1200" height="84" role="img" aria-label="Build practical technology. Optimize resources. Solve meaningful problems.">
+  <defs>
+    <linearGradient id="footerBgLight" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F8FAFC" />
+      <stop offset="50%" stop-color="#F1F5F9" />
+      <stop offset="100%" stop-color="#EFF6FF" />
+    </linearGradient>
+    <linearGradient id="footerLineLight" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#CBD5E1" />
+      <stop offset="50%" stop-color="#0284C7" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#CBD5E1" />
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="1198" height="82" rx="14" fill="url(#footerBgLight)" stroke="url(#footerLineLight)" stroke-width="1.3" />
+  <path d="M 30 42 H 152 L 170 28 H 224" fill="none" stroke="#CBD5E1" stroke-width="1.4" />
+  <circle cx="224" cy="28" r="3" fill="#F8FAFC" stroke="#0284C7" stroke-width="1.5" />
+  <path d="M 1170 42 H 1048 L 1030 56 H 976" fill="none" stroke="#CBD5E1" stroke-width="1.4" />
+  <circle cx="976" cy="56" r="3" fill="#F8FAFC" stroke="#0D9488" stroke-width="1.5" />
+  <text x="600" y="47" text-anchor="middle" fill="#475569" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Ubuntu Mono', monospace" font-size="13" font-weight="600" letter-spacing="1.6">
+    BUILD PRACTICAL TECHNOLOGY  ·  OPTIMIZE RESOURCES  ·  SOLVE MEANINGFUL PROBLEMS
+  </text>
+</svg>

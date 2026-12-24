@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Ashwin S — Engineering Intelligence, From Silicon to Software">
+  <defs>
+    <linearGradient id="bgLight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F8FAFC" />
+      <stop offset="52%" stop-color="#F1F5F9" />
+      <stop offset="100%" stop-color="#EFF6FF" />
+    </linearGradient>
+    <linearGradient id="borderLight" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#CBD5E1" />
+      <stop offset="50%" stop-color="#0284C7" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#CBD5E1" />
+    </linearGradient>
+    <linearGradient id="accentCyanTealLight" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284C7" />
+      <stop offset="100%" stop-color="#0D9488" />
+    </linearGradient>
+    <radialGradient id="ambientGlowLight" cx="50%" cy="46%" r="55%">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.09" />
+      <stop offset="55%" stop-color="#0D9488" stop-opacity="0.04" />
+      <stop offset="100%" stop-color="#F8FAFC" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="gridLight" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#CBD5E1" stroke-width="0.7" stroke-opacity="0.45" />
+    </pattern>
+  </defs>
+
+  <!-- Outer Rounded Container -->
+  <rect x="1" y="1" width="1198" height="298" rx="16" fill="url(#bgLight)" stroke="url(#borderLight)" stroke-width="1.5" />
+  <rect x="2" y="2" width="1196" height="296" rx="15" fill="url(#gridLight)" />
+  <rect x="2" y="2" width="1196" height="296" rx="15" fill="url(#ambientGlowLight)" />
+
+  <!-- Subtle Abstract Silicon QFN Watermark -->
+  <g opacity="0.16" stroke="#0284C7" stroke-width="1" fill="none">
+    <rect x="526" y="76" width="148" height="148" rx="14" stroke-dasharray="6 4" />
+    <rect x="546" y="96" width="108" height="108" rx="8" stroke="#0D9488" stroke-opacity="0.65" />
+  </g>
+
+  <!-- Left PCB Circuit Traces -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 28 74 H 136 L 172 110 H 254" stroke="#CBD5E1" stroke-width="1.6" />
+    <path d="M 28 118 H 104 L 138 152 H 222" stroke="#0284C7" stroke-opacity="0.45" stroke-width="1.5" />
+    <path d="M 28 196 H 124 L 154 166 H 236" stroke="#0D9488" stroke-opacity="0.42" stroke-width="1.5" />
+    <path d="M 64 252 H 168 L 194 226 H 270" stroke="#CBD5E1" stroke-width="1.6" />
+    <path d="M 86 38 V 74 M 186 24 V 66 L 210 90" stroke="#94A3B8" stroke-opacity="0.6" stroke-width="1.2" />
+    <circle cx="254" cy="110" r="3.5" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.5" />
+    <circle cx="222" cy="152" r="4" fill="#F8FAFC" stroke="#0284C7" stroke-width="1.8">
+      <animate attributeName="opacity" values="0.45;1;0.45" dur="3.2s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="236" cy="166" r="3.5" fill="#F8FAFC" stroke="#0D9488" stroke-width="1.6" />
+    <circle cx="270" cy="226" r="3" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.4" />
+    <circle cx="104" cy="118" r="2.5" fill="#0284C7" opacity="0.7" />
+  </g>
+
+  <!-- Right PCB Circuit Traces -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 1172 74 H 1064 L 1028 110 H 946" stroke="#CBD5E1" stroke-width="1.6" />
+    <path d="M 1172 118 H 1096 L 1062 152 H 978" stroke="#0284C7" stroke-opacity="0.45" stroke-width="1.5" />
+    <path d="M 1172 196 H 1076 L 1046 166 H 964" stroke="#0D9488" stroke-opacity="0.42" stroke-width="1.5" />
+    <path d="M 1136 252 H 1032 L 1006 226 H 930" stroke="#CBD5E1" stroke-width="1.6" />
+    <path d="M 1114 38 V 74 M 1014 24 V 66 L 990 90" stroke="#94A3B8" stroke-opacity="0.6" stroke-width="1.2" />
+    <circle cx="946" cy="110" r="3.5" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.5" />
+    <circle cx="978" cy="152" r="4" fill="#F8FAFC" stroke="#0284C7" stroke-width="1.8">
+      <animate attributeName="opacity" values="1;0.4;1" dur="3.6s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="964" cy="166" r="3.5" fill="#F8FAFC" stroke="#0D9488" stroke-width="1.6" />
+    <circle cx="930" cy="226" r="3" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.4" />
+    <circle cx="1096" cy="118" r="2.5" fill="#0D9488" opacity="0.7" />
+  </g>
+
+  <!-- Corner Brackets -->
+  <g stroke="#94A3B8" stroke-width="1.5" fill="none">
+    <path d="M 22 40 V 22 H 40" />
+    <path d="M 1178 40 V 22 H 1160" />
+    <path d="M 22 260 V 278 H 40" />
+    <path d="M 1178 260 V 278 H 1160" />
+  </g>
+
+  <!-- Top Telemetry Header Strip -->
+  <circle cx="348" cy="46" r="3.5" fill="#0D9488">
+    <animate attributeName="opacity" values="0.35;1;0.35" dur="2.6s" repeatCount="indefinite" />
+  </circle>
+  <text x="600" y="50" text-anchor="middle" fill="#475569" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Ubuntu Mono', monospace" font-size="11.5" font-weight="600" letter-spacing="2.2">
+    SYS.PROFILE // SILICON-TO-SOFTWARE   •   EMBEDDED / EDGE-AI / LINUX
+  </text>
+
+  <!-- Primary Centered Identity -->
+  <text x="600" y="128" text-anchor="middle" fill="#0F172A" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', 'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-size="54" font-weight="800" letter-spacing="6">
+    ASHWIN S
+  </text>
+
+  <!-- Cyan-Teal Accent Rule -->
+  <rect x="526" y="146" width="148" height="3" rx="1.5" fill="url(#accentCyanTealLight)" />
+
+  <!-- Centered Tagline -->
+  <text x="600" y="188" text-anchor="middle" fill="#334155" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', 'Ubuntu', 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="600" letter-spacing="0.4">
+    Engineering Intelligence, From Silicon to Software.
+  </text>
+
+  <!-- Centered Domain Capsule -->
+  <rect x="294" y="216" width="612" height="34" rx="17" fill="#FFFFFF" fill-opacity="0.9" stroke="#CBD5E1" stroke-width="1.2" />
+  <text x="600" y="238" text-anchor="middle" fill="#0369A1" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Ubuntu Mono', monospace" font-size="13" font-weight="600" letter-spacing="1.1">
+    Embedded Systems  ·  Edge AI  ·  Linux  ·  Full-Stack Development
+  </text>
+</svg>
