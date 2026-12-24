@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 34" width="760" height="34" role="img" aria-label="Exploring Linux kernel modules, POSIX sockets, embedded firmware, and offline edge intelligence">
+  <path id="tp0_dark">
+    <animate id="t0" attributeName="d" begin="0s;t3.end" dur="4200ms" fill="remove" values="m0,17 h0 ; m0,17 h760 ; m0,17 h760 ; m0,17 h0" keyTimes="0;0.52;0.88;1" />
+  </path>
+  <text font-family="'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', Consolas, monospace" fill="#94A3B8" font-size="13.5" font-weight="500" dominant-baseline="middle" x="50%" text-anchor="middle" letter-spacing="0.3">
+    <textPath href="#tp0_dark">&gt; Exploring Linux kernel modules &amp; character drivers</textPath>
+  </text>
+  <path id="tp1_dark">
+    <animate id="t1" attributeName="d" begin="t0.end" dur="4200ms" fill="remove" values="m0,17 h0 ; m0,17 h760 ; m0,17 h760 ; m0,17 h0" keyTimes="0;0.52;0.88;1" />
+  </path>
+  <text font-family="'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', Consolas, monospace" fill="#94A3B8" font-size="13.5" font-weight="500" dominant-baseline="middle" x="50%" text-anchor="middle" letter-spacing="0.3">
+    <textPath href="#tp1_dark">&gt; Practicing POSIX sockets &amp; network protocols</textPath>
+  </text>
+  <path id="tp2_dark">
+    <animate id="t2" attributeName="d" begin="t1.end" dur="4200ms" fill="remove" values="m0,17 h0 ; m0,17 h760 ; m0,17 h760 ; m0,17 h0" keyTimes="0;0.52;0.88;1" />
+  </path>
+  <text font-family="'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', Consolas, monospace" fill="#94A3B8" font-size="13.5" font-weight="500" dominant-baseline="middle" x="50%" text-anchor="middle" letter-spacing="0.3">
+    <textPath href="#tp2_dark">&gt; Building ESP32 / STM32 firmware &amp; embedded Linux</textPath>
+  </text>
+  <path id="tp3_dark">
+    <animate id="t3" attributeName="d" begin="t2.end" dur="4200ms" fill="remove" values="m0,17 h0 ; m0,17 h760 ; m0,17 h760 ; m0,17 h0" keyTimes="0;0.52;0.88;1" />
+  </path>
+  <text font-family="'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', Consolas, monospace" fill="#94A3B8" font-size="13.5" font-weight="500" dominant-baseline="middle" x="50%" text-anchor="middle" letter-spacing="0.3">
+    <textPath href="#tp3_dark">&gt; Connecting edge hardware with offline intelligence</textPath>
+  </text>
+</svg>

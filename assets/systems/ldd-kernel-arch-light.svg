@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="Linux Device Driver and Kernel Exploration Architecture">
+  <defs>
+    <linearGradient id="lddBg_light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F8FAFC" />
+      <stop offset="100%" stop-color="#EFF6FF" />
+    </linearGradient>
+    <marker id="lddArr_light" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0284C7" />
+    </marker>
+  </defs>
+
+  <rect x="1" y="1" width="958" height="538" rx="14" fill="url(#lddBg_light)" stroke="#94A3B8" stroke-width="1.5" />
+
+  <!-- Header -->
+  <circle cx="38" cy="36" r="5" fill="#0284C7" />
+  <text x="52" y="41" fill="#0F172A" font-family="'Inter', 'Segoe UI', 'Ubuntu', 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="800">Linux Kernel &amp; Systems Exploration Stack</text>
+  <text x="922" y="40" text-anchor="end" fill="#475569" font-family="'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', Consolas, monospace" font-size="11.5" font-weight="600">LDD-Placement</text>
+
+  <!-- LAYER 1: USER SPACE -->
+  <rect x="30" y="64" width="900" height="106" rx="11" fill="#F1F5F9" stroke="#2563EB" stroke-opacity="0.55" stroke-width="1.2" />
+  <text x="48" y="87" fill="#1D4ED8" font-family="'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1">LAYER 1 · USER SPACE &amp; DIAGNOSTICS</text>
+
+  <g>
+    <rect x="48" y="100" width="204" height="56" rx="8" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1" />
+    <text x="150" y="124" text-anchor="middle" fill="#0F172A" font-family="'Inter', 'Segoe UI', 'Ubuntu', 'DejaVu Sans', Arial, sans-serif" font-size="12.5" font-weight="700">C Applications</text>
+    <text x="150" y="143" text-anchor="middle" fill="#475569" font-family="'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', Consolas, monospace" font-size="10">gpio_user_app · user_app</text>
+
+    <rect x="268" y="100" width="208" height="56" rx="8" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1" />
+    <text x="372" y="124" text-anchor="middle" fill="#0F172A" font-family="'Inter', 'Segoe UI', 'Ubuntu', 'DejaVu Sans', Arial, sans-serif" font-size="12.5" font-weight="700">POSIX Sockets</text>
+    <text x="372" y="143" text-anchor="middle" fill="#475569" font-family="'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', Consolas, monospace" font-size="10">TCP/UDP · OS/Socket</text>
+
+    <rect x="492" y="100" width="222" height="56" rx="8" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1" />
+    <text x="603" y="124" text-anchor="middle" fill="#0F172A" font-family="'Inter', 'Segoe UI', 'Ubuntu', 'DejaVu Sans', Arial, sans-serif" font-size="12.5" font-weight="700">Processes &amp; IPC</text>
+    <text x="603" y="143" text-anchor="middle" fill="#475569" font-family="'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', Consolas, monospace" font-size="10">fork/exec · OS/SystemProgramming</text>
+
+    <rect x="730" y="100" width="182" height="56" rx="8" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1" />
+    <text x="821" y="124" text-anchor="middle" fill="#0F172A" font-family="'Inter', 'Segoe UI', 'Ubuntu', 'DejaVu Sans', Arial, sans-serif" font-size="12.5" font-weight="700">Debugging Tools</text>
+    <text x="821" y="143" text-anchor="middle" fill="#475569" font-family="'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', Consolas, monospace" font-size="10">GDB · OS/objdumpgdb</text>
+  </g>
+
+  <!-- SYSCALL BOUNDARY -->
+  <line x1="48" y1="203" x2="210" y2="203" stroke="#0284C7" stroke-width="1.4" stroke-dasharray="6 4" />
+  <line x1="750" y1="203" x2="912" y2="203" stroke="#0284C7" stroke-width="1.4" stroke-dasharray="6 4" />
+  <rect x="218" y="185" width="524" height="36" rx="18" fill="#0F172A" stroke="#0284C7" stroke-width="1.3" />
+  <text x="480" y="207" text-anchor="middle" fill="#22D3EE" font-family="'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', Consolas, monospace" font-size="11.5" font-weight="700">
+    SYSCALL BOUNDARY :  open() · read() · write() · ioctl() · socket()
+  </text>
+  <line x1="480" y1="170" x2="480" y2="183" stroke="#0284C7" stroke-width="1.6" marker-end="url(#lddArr_light)" />
+  <line x1="480" y1="221" x2="480" y2="236" stroke="#0284C7" stroke-width="1.6" marker-end="url(#lddArr_light)" />
+
+  <!-- LAYER 2: KERNEL EXPLORATION -->
+  <rect x="30" y="238" width="900" height="128" rx="11" fill="#F1F5F9" stroke="#0D9488" stroke-opacity="0.65" stroke-width="1.2" />
+  <text x="48" y="261" fill="#0D9488" font-family="'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1">LAYER 2 · KERNEL SPACE EXERCISES (OS/Kernal)</text>
+
+  <g>
+    <rect x="48" y="276" width="204" height="72" rx="8" fill="#FFFFFF" stroke="#0D9488" stroke-opacity="0.5" stroke-width="1.1" />
+    <text x="150" y="302" text-anchor="middle" fill="#0F172A" font-family="'Inter', 'Segoe UI', 'Ubuntu', 'DejaVu Sans', Arial, sans-serif" font-size="12.5" font-weight="700">Kernel Modules</text>
+    <text x="150" y="321" text-anchor="middle" fill="#475569" font-family="'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', Consolas, monospace" font-size="10">hello_kernel.c · Makefile</text>
+    <text x="150" y="337" text-anchor="middle" fill="#64748B" font-family="'Inter', 'Segoe UI', 'Ubuntu', 'DejaVu Sans', Arial, sans-serif" font-size="9.5">init / exit lifecycle</text>
+
+    <rect x="268" y="276" width="208" height="72" rx="8" fill="#FFFFFF" stroke="#0284C7" stroke-opacity="0.5" stroke-width="1.1" />
+    <text x="372" y="302" text-anchor="middle" fill="#0F172A" font-family="'Inter', 'Segoe UI', 'Ubuntu', 'DejaVu Sans', Arial, sans-serif" font-size="12.5" font-weight="700">Char Drivers &amp; IOCTL</text>
+    <text x="372" y="321" text-anchor="middle" fill="#475569" font-family="'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', Consolas, monospace" font-size="10">mychardev · gpio_irq_driver</text>
+    <text x="372" y="337" text-anchor="middle" fill="#64748B" font-family="'Inter', 'Segoe UI', 'Ubuntu', 'DejaVu Sans', Arial, sans-serif" font-size="9.5">Character Drivers / IOCTL</text>
+
+    <rect x="492" y="276" width="208" height="72" rx="8" fill="#FFFFFF" stroke="#0D9488" stroke-opacity="0.5" stroke-width="1.1" />
+    <text x="596" y="302" text-anchor="middle" fill="#0F172A" font-family="'Inter', 'Segoe UI', 'Ubuntu', 'DejaVu Sans', Arial, sans-serif" font-size="12.5" font-weight="700">Jiffies &amp; Timing</text>
+    <text x="596" y="321" text-anchor="middle" fill="#475569" font-family="'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', Consolas, monospace" font-size="10">keyboard_timeout.c</text>
+    <text x="596" y="337" text-anchor="middle" fill="#64748B" font-family="'Inter', 'Segoe UI', 'Ubuntu', 'DejaVu Sans', Arial, sans-serif" font-size="9.5">OS/Kernal/Jiffies</text>
+
+    <rect x="716" y="276" width="196" height="72" rx="8" fill="#FFFFFF" stroke="#2563EB" stroke-opacity="0.5" stroke-width="1.1" />
+    <text x="814" y="302" text-anchor="middle" fill="#0F172A" font-family="'Inter', 'Segoe UI', 'Ubuntu', 'DejaVu Sans', Arial, sans-serif" font-size="12.5" font-weight="700">Memory &amp; OS Labs</text>
+    <text x="814" y="321" text-anchor="middle" fill="#475569" font-family="'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', Consolas, monospace" font-size="10">buddy · LRU · irq_circbuf</text>
+    <text x="814" y="337" text-anchor="middle" fill="#64748B" font-family="'Inter', 'Segoe UI', 'Ubuntu', 'DejaVu Sans', Arial, sans-serif" font-size="9.5">Class Test simulations</text>
+  </g>
+
+  <line x1="480" y1="366" x2="480" y2="388" stroke="#0284C7" stroke-width="1.6" marker-end="url(#lddArr_light)" />
+
+  <!-- LAYER 3: HARDWARE & PROTOCOL SIMULATION -->
+  <rect x="30" y="390" width="900" height="104" rx="11" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.2" />
+  <text x="48" y="413" fill="#0284C7" font-family="'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1">LAYER 3 · PROTOCOL &amp; PERIPHERAL SIMULATION</text>
+
+  <rect x="48" y="426" width="548" height="54" rx="8" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1" />
+  <text x="322" y="449" text-anchor="middle" fill="#0F172A" font-family="'Inter', 'Segoe UI', 'Ubuntu', 'DejaVu Sans', Arial, sans-serif" font-size="12.5" font-weight="700">Modular C I2C Bus Simulator (Protocol_simulation)</text>
+  <text x="322" y="468" text-anchor="middle" fill="#475569" font-family="'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', Consolas, monospace" font-size="10">master · slave · bus · clock · arbitration · protocol · terminal UI</text>
+
+  <rect x="614" y="426" width="298" height="54" rx="8" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1" />
+  <text x="763" y="449" text-anchor="middle" fill="#0F172A" font-family="'Inter', 'Segoe UI', 'Ubuntu', 'DejaVu Sans', Arial, sans-serif" font-size="12.5" font-weight="700">Build &amp; Hardware Interfaces</text>
+  <text x="763" y="468" text-anchor="middle" fill="#475569" font-family="'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', Consolas, monospace" font-size="10">GNU Make · GPIO / IRQ concepts · QNX notes</text>
+
+  <!-- Footer Note -->
+  <text x="480" y="518" text-anchor="middle" fill="#64748B" font-family="'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', Consolas, monospace" font-size="10.5">
+    Hands-on Linux kernel, systems programming, and protocol coursework exercises — not production drivers
+  </text>
+</svg>

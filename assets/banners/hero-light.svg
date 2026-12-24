@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 330" width="1200" height="330" role="img" aria-label="Ashwin S — From Kernel Modules to Connected Machines">
+  <defs>
+    <linearGradient id="hBg_light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F8FAFC" />
+      <stop offset="55%" stop-color="#EFF6FF" />
+      <stop offset="100%" stop-color="#F8FAFC" />
+    </linearGradient>
+    <linearGradient id="hBorder_light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#CBD5E1" />
+      <stop offset="35%" stop-color="#2563EB" stop-opacity="0.55" />
+      <stop offset="55%" stop-color="#0284C7" stop-opacity="0.7" />
+      <stop offset="75%" stop-color="#0D9488" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#CBD5E1" />
+    </linearGradient>
+    <linearGradient id="hRule_light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2563EB" />
+      <stop offset="50%" stop-color="#0284C7" />
+      <stop offset="100%" stop-color="#0D9488" />
+    </linearGradient>
+    <radialGradient id="hGlow_light" cx="50%" cy="42%" r="48%">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.08" />
+      <stop offset="55%" stop-color="#2563EB" stop-opacity="0.04" />
+      <stop offset="100%" stop-color="#F8FAFC" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="hGrid_light" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#CBD5E1" stroke-width="0.6" stroke-opacity="0.45" />
+    </pattern>
+  </defs>
+
+  <!-- Outer Frame -->
+  <rect x="1" y="1" width="1198" height="328" rx="16" fill="url(#hBg_light)" stroke="url(#hBorder_light)" stroke-width="1.5" />
+  <rect x="2" y="2" width="1196" height="326" rx="15" fill="url(#hGrid_light)" />
+  <rect x="2" y="2" width="1196" height="326" rx="15" fill="url(#hGlow_light)" />
+
+  <!-- Corner Fiducials -->
+  <g stroke="#94A3B8" stroke-width="1.4" fill="none" opacity="0.8">
+    <path d="M 20 38 V 20 H 38" />
+    <path d="M 1180 38 V 20 H 1162" />
+    <path d="M 20 292 V 310 H 38" />
+    <path d="M 1180 292 V 310 H 1162" />
+  </g>
+
+  <!-- LEFT FLANK: Minimalist Linux Kernel Stack + Terminal -->
+  <g transform="translate(36, 56)" opacity="0.95">
+    <rect x="0" y="0" width="212" height="34" rx="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.1" />
+    <circle cx="16" cy="17" r="3" fill="#2563EB" />
+    <text x="28" y="21" fill="#334155" font-family="'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="0.6">USER SPACE</text>
+
+    <line x1="106" y1="34" x2="106" y2="48" stroke="#0284C7" stroke-width="1.2" stroke-dasharray="3 2" />
+    <rect x="0" y="48" width="212" height="34" rx="7" fill="#FFFFFF" stroke="#0284C7" stroke-opacity="0.6" stroke-width="1.1" />
+    <circle cx="16" cy="65" r="3" fill="#0284C7" />
+    <text x="28" y="69" fill="#0284C7" font-family="'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="0.6">SYSCALL / IOCTL</text>
+
+    <line x1="106" y1="82" x2="106" y2="96" stroke="#0D9488" stroke-width="1.2" stroke-dasharray="3 2" />
+    <rect x="0" y="96" width="212" height="34" rx="7" fill="#FFFFFF" stroke="#0D9488" stroke-opacity="0.6" stroke-width="1.1" />
+    <circle cx="16" cy="113" r="3" fill="#0D9488" />
+    <text x="28" y="117" fill="#0D9488" font-family="'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="0.6">KERNEL MODULES</text>
+
+    <line x1="106" y1="130" x2="106" y2="144" stroke="#94A3B8" stroke-width="1.2" />
+    <rect x="0" y="144" width="212" height="32" rx="7" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.1" />
+    <text x="106" y="164" text-anchor="middle" fill="#475569" font-family="'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="0.4">HW BUS: SPI · I2C · UART</text>
+
+    <!-- Mini Terminal Pill -->
+    <rect x="0" y="190" width="212" height="28" rx="6" fill="#0F172A" stroke="#94A3B8" stroke-width="1" />
+    <circle cx="12" cy="204" r="2.6" fill="#14B8A6" />
+    <text x="24" y="208" fill="#22D3EE" font-family="'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', Consolas, monospace" font-size="9.8">$ lsmod | grep drv</text>
+  </g>
+
+  <!-- Subtle Left Connector Traces toward Center -->
+  <g fill="none" stroke="#94A3B8" stroke-width="1.2" opacity="0.55">
+    <path d="M 248 121 H 282 L 296 135" />
+    <path d="M 248 169 H 276 L 290 155" />
+    <circle cx="296" cy="135" r="2.5" fill="#0284C7" stroke="none" />
+    <circle cx="290" cy="155" r="2.5" fill="#0D9488" stroke="none" />
+  </g>
+
+  <!-- RIGHT FLANK: Minimalist QFN MCU + Connected Network Nodes -->
+  <g transform="translate(952, 56)" opacity="0.95">
+    <!-- Traces from MCU to Nodes -->
+    <g fill="none" stroke="#94A3B8" stroke-width="1.2">
+      <path d="M 60 88 H 28 L 16 40" stroke="#0284C7" stroke-opacity="0.55" />
+      <path d="M 152 88 H 184 L 196 40" stroke="#2563EB" stroke-opacity="0.55" />
+      <path d="M 60 124 H 28 L 16 178" stroke="#0D9488" stroke-opacity="0.55" />
+      <path d="M 152 124 H 184 L 196 178" stroke="#0284C7" stroke-opacity="0.55" />
+    </g>
+
+    <!-- QFN Chip Pins -->
+    <g stroke="#94A3B8" stroke-width="2" stroke-linecap="round">
+      <path d="M 78 58 V 68 M 94 58 V 68 M 110 58 V 68 M 126 58 V 68" />
+      <path d="M 78 144 V 154 M 94 144 V 154 M 110 144 V 154 M 126 144 V 154" />
+      <path d="M 52 82 H 62 M 52 98 H 62 M 52 114 H 62 M 52 130 H 62" />
+      <path d="M 142 82 H 152 M 142 98 H 152 M 142 114 H 152 M 142 130 H 152" />
+    </g>
+
+    <!-- QFN Chip Body -->
+    <rect x="62" y="68" width="80" height="76" rx="10" fill="#FFFFFF" stroke="#0284C7" stroke-opacity="0.7" stroke-width="1.4" />
+    <rect x="74" y="80" width="56" height="52" rx="6" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1" />
+    <circle cx="72" cy="78" r="2.2" fill="#0D9488" />
+    <text x="102" y="103" text-anchor="middle" fill="#0F172A" font-family="'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', Consolas, monospace" font-size="10.5" font-weight="700">MCU /</text>
+    <text x="102" y="118" text-anchor="middle" fill="#0284C7" font-family="'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', Consolas, monospace" font-size="10" font-weight="700">LINUX</text>
+
+    <!-- Network Node Pills -->
+    <rect x="0" y="14" width="90" height="28" rx="14" fill="#FFFFFF" stroke="#0284C7" stroke-opacity="0.65" stroke-width="1.1" />
+    <text x="45" y="32" text-anchor="middle" fill="#334155" font-family="'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', Consolas, monospace" font-size="9.5" font-weight="700">TCP / IP</text>
+
+    <rect x="118" y="14" width="94" height="28" rx="14" fill="#FFFFFF" stroke="#2563EB" stroke-opacity="0.65" stroke-width="1.1" />
+    <text x="165" y="32" text-anchor="middle" fill="#334155" font-family="'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', Consolas, monospace" font-size="9.5" font-weight="700">WebSocket</text>
+
+    <rect x="0" y="176" width="94" height="28" rx="14" fill="#FFFFFF" stroke="#0D9488" stroke-opacity="0.65" stroke-width="1.1" />
+    <text x="47" y="194" text-anchor="middle" fill="#334155" font-family="'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', Consolas, monospace" font-size="9.5" font-weight="700">ESP-NOW</text>
+
+    <rect x="118" y="176" width="94" height="28" rx="14" fill="#FFFFFF" stroke="#0284C7" stroke-opacity="0.65" stroke-width="1.1" />
+    <circle cx="132" cy="190" r="2.6" fill="#0D9488" />
+    <text x="170" y="194" text-anchor="middle" fill="#334155" font-family="'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', Consolas, monospace" font-size="9.5" font-weight="700">Edge AI</text>
+  </g>
+
+  <!-- Subtle Right Connector Traces toward Center -->
+  <g fill="none" stroke="#94A3B8" stroke-width="1.2" opacity="0.55">
+    <path d="M 952 121 H 918 L 904 135" />
+    <path d="M 952 169 H 924 L 910 155" />
+    <circle cx="904" cy="135" r="2.5" fill="#2563EB" stroke="none" />
+    <circle cx="910" cy="155" r="2.5" fill="#0284C7" stroke="none" />
+  </g>
+
+  <!-- CENTER EDITORIAL TYPOGRAPHY -->
+  <text x="600" y="64" text-anchor="middle" fill="#475569" font-family="'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', Consolas, monospace" font-size="10.8" font-weight="600" letter-spacing="1.8">
+    LINUX · DEVICE DRIVERS · NETWORKING · EMBEDDED SYSTEMS · EDGE AI
+  </text>
+
+  <text x="600" y="132" text-anchor="middle" fill="#0F172A" font-family="'Inter', 'Segoe UI', 'Ubuntu', 'DejaVu Sans', Arial, sans-serif" font-size="52" font-weight="800" letter-spacing="5.5">
+    ASHWIN S
+  </text>
+
+  <rect x="520" y="149" width="160" height="3.2" rx="1.6" fill="url(#hRule_light)" />
+
+  <text x="600" y="191" text-anchor="middle" fill="#0F172A" font-family="'Inter', 'Segoe UI', 'Ubuntu', 'DejaVu Sans', Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="0.2">
+    From Kernel Modules to Connected Machines.
+  </text>
+
+  <text x="600" y="220" text-anchor="middle" fill="#475569" font-family="'Inter', 'Segoe UI', 'Ubuntu', 'DejaVu Sans', Arial, sans-serif" font-size="13.8" font-weight="500">
+    Exploring Linux internals, building embedded systems, and connecting intelligent devices.
+  </text>
+
+  <!-- Bottom Identity Capsule -->
+  <rect x="268" y="248" width="664" height="36" rx="18" fill="#FFFFFF" fill-opacity="0.92" stroke="#CBD5E1" stroke-width="1.2" />
+  <text x="600" y="270" text-anchor="middle" fill="#0284C7" font-family="'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', Consolas, monospace" font-size="10.4" font-weight="600" letter-spacing="0.35">
+    Linux &amp; Embedded Systems  |  Device Driver Development  |  Networking  |  Edge Intelligence
+  </text>
+</svg>

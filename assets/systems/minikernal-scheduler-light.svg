@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="MiniKernal CPU Scheduling and Process State Architecture">
+  <defs>
+    <linearGradient id="mkBg_light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F8FAFC" />
+      <stop offset="100%" stop-color="#EFF6FF" />
+    </linearGradient>
+    <marker id="mkArr_light" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0284C7" />
+    </marker>
+    <marker id="mkArrTeal_light" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0D9488" />
+    </marker>
+  </defs>
+
+  <rect x="1" y="1" width="958" height="538" rx="14" fill="url(#mkBg_light)" stroke="#94A3B8" stroke-width="1.5" />
+
+  <!-- Header -->
+  <circle cx="38" cy="36" r="5" fill="#2563EB" />
+  <text x="52" y="41" fill="#0F172A" font-family="'Inter', 'Segoe UI', 'Ubuntu', 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="800">MiniKernal — Process States &amp; CPU Scheduler</text>
+  <text x="922" y="40" text-anchor="end" fill="#475569" font-family="'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', Consolas, monospace" font-size="11.5" font-weight="600">Modular C Simulator</text>
+
+  <!-- PROCESS STATE MACHINE PANEL -->
+  <rect x="30" y="64" width="900" height="172" rx="11" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.2" />
+  <text x="48" y="88" fill="#0284C7" font-family="'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1">PROCESS LIFECYCLE &amp; STATE TRANSITIONS</text>
+
+  <!-- State Nodes -->
+  <rect x="58" y="114" width="136" height="56" rx="10" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4" />
+  <text x="126" y="139" text-anchor="middle" fill="#0F172A" font-family="'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', Consolas, monospace" font-size="13" font-weight="700">NEW</text>
+  <text x="126" y="156" text-anchor="middle" fill="#475569" font-family="'Inter', 'Segoe UI', 'Ubuntu', 'DejaVu Sans', Arial, sans-serif" font-size="10">process init</text>
+
+  <rect x="260" y="114" width="166" height="56" rx="10" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.6" />
+  <text x="343" y="139" text-anchor="middle" fill="#1D4ED8" font-family="'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', Consolas, monospace" font-size="13" font-weight="700">READY QUEUE</text>
+  <text x="343" y="156" text-anchor="middle" fill="#475569" font-family="'Inter', 'Segoe UI', 'Ubuntu', 'DejaVu Sans', Arial, sans-serif" font-size="10">waiting for CPU</text>
+
+  <rect x="498" y="114" width="174" height="56" rx="10" fill="#FFFFFF" stroke="#0284C7" stroke-width="1.8" />
+  <text x="585" y="139" text-anchor="middle" fill="#0284C7" font-family="'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', Consolas, monospace" font-size="13" font-weight="700">RUNNING (CPU)</text>
+  <text x="585" y="156" text-anchor="middle" fill="#475569" font-family="'Inter', 'Segoe UI', 'Ubuntu', 'DejaVu Sans', Arial, sans-serif" font-size="10">tick execution</text>
+
+  <rect x="742" y="114" width="158" height="56" rx="10" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.6" />
+  <text x="821" y="139" text-anchor="middle" fill="#0D9488" font-family="'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', Consolas, monospace" font-size="13" font-weight="700">TERMINATED</text>
+  <text x="821" y="156" text-anchor="middle" fill="#475569" font-family="'Inter', 'Segoe UI', 'Ubuntu', 'DejaVu Sans', Arial, sans-serif" font-size="10">metrics recorded</text>
+
+  <!-- Forward arrows -->
+  <line x1="194" y1="142" x2="256" y2="142" stroke="#0284C7" stroke-width="1.6" marker-end="url(#mkArr_light)" />
+  <text x="225" y="133" text-anchor="middle" fill="#64748B" font-family="'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', Consolas, monospace" font-size="9.5">admit</text>
+
+  <line x1="426" y1="142" x2="494" y2="142" stroke="#0284C7" stroke-width="1.6" marker-end="url(#mkArr_light)" />
+  <text x="460" y="133" text-anchor="middle" fill="#64748B" font-family="'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', Consolas, monospace" font-size="9.5">dispatch</text>
+
+  <line x1="672" y1="142" x2="738" y2="142" stroke="#0D9488" stroke-width="1.6" marker-end="url(#mkArrTeal_light)" />
+  <text x="705" y="133" text-anchor="middle" fill="#64748B" font-family="'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', Consolas, monospace" font-size="9.5">complete</text>
+
+  <!-- Preempt / Quantum return loop -->
+  <path d="M 585 170 V 206 H 343 V 174" fill="none" stroke="#0284C7" stroke-width="1.4" stroke-dasharray="5 3" marker-end="url(#mkArr_light)" />
+  <rect x="369" y="193" width="190" height="24" rx="12" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1" />
+  <text x="464" y="209" text-anchor="middle" fill="#0284C7" font-family="'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', Consolas, monospace" font-size="9.6" font-weight="600">quantum expired / preempt</text>
+
+  <!-- MIDDLE ROW: SCHEDULER ALGORITHMS & PCB -->
+  <g>
+    <rect x="30" y="256" width="540" height="118" rx="11" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.2" />
+    <text x="48" y="280" fill="#1D4ED8" font-family="'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1">PLUGGABLE SCHEDULING POLICIES</text>
+
+    <rect x="48" y="295" width="158" height="62" rx="8" fill="#FFFFFF" stroke="#2563EB" stroke-opacity="0.65" stroke-width="1.2" />
+    <text x="127" y="321" text-anchor="middle" fill="#0F172A" font-family="'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', Consolas, monospace" font-size="13.5" font-weight="700">FIFO</text>
+    <text x="127" y="341" text-anchor="middle" fill="#475569" font-family="'Inter', 'Segoe UI', 'Ubuntu', 'DejaVu Sans', Arial, sans-serif" font-size="10">Arrival-order queue</text>
+
+    <rect x="221" y="295" width="158" height="62" rx="8" fill="#FFFFFF" stroke="#0284C7" stroke-opacity="0.65" stroke-width="1.2" />
+    <text x="300" y="321" text-anchor="middle" fill="#0F172A" font-family="'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', Consolas, monospace" font-size="13.5" font-weight="700">SJF</text>
+    <text x="300" y="341" text-anchor="middle" fill="#475569" font-family="'Inter', 'Segoe UI', 'Ubuntu', 'DejaVu Sans', Arial, sans-serif" font-size="10">Shortest job first</text>
+
+    <rect x="394" y="295" width="158" height="62" rx="8" fill="#FFFFFF" stroke="#0D9488" stroke-opacity="0.65" stroke-width="1.2" />
+    <text x="473" y="321" text-anchor="middle" fill="#0F172A" font-family="'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', Consolas, monospace" font-size="13.5" font-weight="700">Round Robin</text>
+    <text x="473" y="341" text-anchor="middle" fill="#475569" font-family="'Inter', 'Segoe UI', 'Ubuntu', 'DejaVu Sans', Arial, sans-serif" font-size="10">Time quantum (q = N)</text>
+
+    <!-- PCB Struct Card -->
+    <rect x="590" y="256" width="340" height="118" rx="11" fill="#F1F5F9" stroke="#0D9488" stroke-opacity="0.55" stroke-width="1.2" />
+    <text x="608" y="280" fill="#0D9488" font-family="'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1">PROCESS CONTROL BLOCK (PCB)</text>
+    <rect x="608" y="294" width="304" height="64" rx="8" fill="#0F172A" stroke="#94A3B8" stroke-width="1" />
+    <text x="624" y="317" fill="#22D3EE" font-family="'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', Consolas, monospace" font-size="11">struct Process { pid, state, arrival,</text>
+    <text x="624" y="335" fill="#94A3B8" font-family="'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', Consolas, monospace" font-size="11">  burst_time, remaining, wait_time,</text>
+    <text x="624" y="351" fill="#14B8A6" font-family="'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', Consolas, monospace" font-size="11">  turnaround_time };</text>
+  </g>
+
+  <!-- BOTTOM: ILLUSTRATIVE TICK TIMELINE -->
+  <rect x="30" y="394" width="900" height="112" rx="11" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.2" />
+  <text x="48" y="418" fill="#475569" font-family="'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', Consolas, monospace" font-size="11" font-weight="700" letter-spacing="0.8">ILLUSTRATIVE ROUND-ROBIN TICK TIMELINE (q = 2)</text>
+
+  <g>
+    <rect x="48" y="434" width="138" height="36" rx="6" fill="#2563EB" />
+    <text x="117" y="457" text-anchor="middle" fill="#FFFFFF" font-family="'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', Consolas, monospace" font-size="12" font-weight="700">P1</text>
+
+    <rect x="192" y="434" width="138" height="36" rx="6" fill="#0284C7" />
+    <text x="261" y="457" text-anchor="middle" fill="#0F172A" font-family="'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', Consolas, monospace" font-size="12" font-weight="700">P2</text>
+
+    <rect x="336" y="434" width="138" height="36" rx="6" fill="#0D9488" />
+    <text x="405" y="457" text-anchor="middle" fill="#FFFFFF" font-family="'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', Consolas, monospace" font-size="12" font-weight="700">P3</text>
+
+    <rect x="480" y="434" width="138" height="36" rx="6" fill="#2563EB" />
+    <text x="549" y="457" text-anchor="middle" fill="#FFFFFF" font-family="'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', Consolas, monospace" font-size="12" font-weight="700">P1</text>
+
+    <rect x="624" y="434" width="138" height="36" rx="6" fill="#0284C7" />
+    <text x="693" y="457" text-anchor="middle" fill="#0F172A" font-family="'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', Consolas, monospace" font-size="12" font-weight="700">P2</text>
+
+    <rect x="768" y="434" width="144" height="36" rx="6" fill="#0D9488" />
+    <text x="840" y="457" text-anchor="middle" fill="#FFFFFF" font-family="'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', Consolas, monospace" font-size="12" font-weight="700">P3 (done)</text>
+  </g>
+
+  <!-- Axis ticks -->
+  <g fill="#64748B" font-family="'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', Consolas, monospace" font-size="10">
+    <text x="48" y="490">t=0</text>
+    <text x="192" y="490">t=2</text>
+    <text x="336" y="490">t=4</text>
+    <text x="480" y="490">t=6</text>
+    <text x="624" y="490">t=8</text>
+    <text x="768" y="490">t=10</text>
+    <text x="912" y="490" text-anchor="end">t=12</text>
+  </g>
+</svg>

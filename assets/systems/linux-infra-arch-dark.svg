@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="Linux Host Infrastructure and Containerization Architecture">
+  <defs>
+    <linearGradient id="liBg_dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070D1A" />
+      <stop offset="100%" stop-color="#0F172A" />
+    </linearGradient>
+    <marker id="liArr_dark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#22D3EE" />
+    </marker>
+  </defs>
+
+  <rect x="1" y="1" width="958" height="538" rx="14" fill="url(#liBg_dark)" stroke="#334155" stroke-width="1.5" />
+
+  <!-- Header -->
+  <circle cx="38" cy="36" r="5" fill="#14B8A6" />
+  <text x="52" y="41" fill="#F8FAFC" font-family="'Inter', 'Segoe UI', 'Ubuntu', 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="800">Linux Host &amp; Container Infrastructure</text>
+  <text x="922" y="40" text-anchor="end" fill="#94A3B8" font-family="'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', Consolas, monospace" font-size="11.5" font-weight="600">Docker · Podman · Distrobox</text>
+
+  <!-- TOP: TWO CONTAINER WORKFLOW CARDS -->
+  <!-- Left Card: Docker-for-Linux -->
+  <rect x="30" y="72" width="436" height="278" rx="12" fill="#0B1324" stroke="#2563EB" stroke-opacity="0.65" stroke-width="1.4" />
+  <rect x="46" y="72" width="404" height="4" rx="2" fill="#2563EB" />
+  <text x="54" y="108" fill="#60A5FA" font-family="'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1">MULTI-DISTRO AUTOMATION</text>
+  <text x="54" y="135" fill="#F8FAFC" font-family="'Inter', 'Segoe UI', 'Ubuntu', 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="800">Docker-for-Linux</text>
+  <text x="54" y="159" fill="#94A3B8" font-family="'Inter', 'Segoe UI', 'Ubuntu', 'DejaVu Sans', Arial, sans-serif" font-size="12">Shell installer, daemon setup &amp; clean uninstall scripts</text>
+
+  <g>
+    <rect x="54" y="180" width="118" height="44" rx="8" fill="#111C33" stroke="#334155" stroke-width="1" />
+    <text x="113" y="207" text-anchor="middle" fill="#F8FAFC" font-family="'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', Consolas, monospace" font-size="11.5" font-weight="700">Ubuntu</text>
+
+    <rect x="188" y="180" width="118" height="44" rx="8" fill="#111C33" stroke="#334155" stroke-width="1" />
+    <text x="247" y="207" text-anchor="middle" fill="#F8FAFC" font-family="'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', Consolas, monospace" font-size="11.5" font-weight="700">Fedora</text>
+
+    <rect x="322" y="180" width="118" height="44" rx="8" fill="#111C33" stroke="#334155" stroke-width="1" />
+    <text x="381" y="207" text-anchor="middle" fill="#F8FAFC" font-family="'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', Consolas, monospace" font-size="11.5" font-weight="700">Arch Linux</text>
+  </g>
+
+  <rect x="54" y="242" width="386" height="84" rx="9" fill="#050A14" stroke="#334155" stroke-width="1" />
+  <text x="72" y="268" fill="#22D3EE" font-family="'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', Consolas, monospace" font-size="11">$ ./install-docker.sh</text>
+  <text x="72" y="290" fill="#94A3B8" font-family="'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', Consolas, monospace" font-size="10.5">[+] Repo setup · Docker Engine · CLI</text>
+  <text x="72" y="311" fill="#14B8A6" font-family="'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', Consolas, monospace" font-size="10.5">[+] systemd service &amp; user group config</text>
+
+  <!-- Right Card: Distrobox + Podman -->
+  <rect x="494" y="72" width="436" height="278" rx="12" fill="#0B1324" stroke="#22D3EE" stroke-opacity="0.65" stroke-width="1.4" />
+  <rect x="510" y="72" width="404" height="4" rx="2" fill="#22D3EE" />
+  <text x="518" y="108" fill="#22D3EE" font-family="'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1">ROOTLESS CONTAINER TERMINAL</text>
+  <text x="518" y="135" fill="#F8FAFC" font-family="'Inter', 'Segoe UI', 'Ubuntu', 'DejaVu Sans', Arial, sans-serif" font-size="18" font-weight="800">Ubuntu 24.04 on Arch</text>
+  <text x="518" y="159" fill="#94A3B8" font-family="'Inter', 'Segoe UI', 'Ubuntu', 'DejaVu Sans', Arial, sans-serif" font-size="12">Powered by Distrobox + Podman with host integration</text>
+
+  <rect x="518" y="180" width="386" height="66" rx="9" fill="#111C33" stroke="#14B8A6" stroke-opacity="0.55" stroke-width="1" />
+  <text x="711" y="206" text-anchor="middle" fill="#F8FAFC" font-family="'Inter', 'Segoe UI', 'Ubuntu', 'DejaVu Sans', Arial, sans-serif" font-size="13" font-weight="700">Ubuntu 24.04 Container Workspace</text>
+  <text x="711" y="228" text-anchor="middle" fill="#94A3B8" font-family="'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', Consolas, monospace" font-size="10.5">apt packages · isolated userland · desktop launcher</text>
+
+  <g>
+    <rect x="518" y="264" width="120" height="58" rx="8" fill="#111C33" stroke="#334155" stroke-width="1" />
+    <text x="578" y="290" text-anchor="middle" fill="#22D3EE" font-family="'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', Consolas, monospace" font-size="10.5" font-weight="700">$HOME</text>
+    <text x="578" y="308" text-anchor="middle" fill="#94A3B8" font-family="'Inter', 'Segoe UI', 'Ubuntu', 'DejaVu Sans', Arial, sans-serif" font-size="10">shared files</text>
+
+    <rect x="651" y="264" width="120" height="58" rx="8" fill="#111C33" stroke="#334155" stroke-width="1" />
+    <text x="711" y="290" text-anchor="middle" fill="#14B8A6" font-family="'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', Consolas, monospace" font-size="10.5" font-weight="700">Wayland/X11</text>
+    <text x="711" y="308" text-anchor="middle" fill="#94A3B8" font-family="'Inter', 'Segoe UI', 'Ubuntu', 'DejaVu Sans', Arial, sans-serif" font-size="10">GUI passthrough</text>
+
+    <rect x="784" y="264" width="120" height="58" rx="8" fill="#111C33" stroke="#334155" stroke-width="1" />
+    <text x="844" y="290" text-anchor="middle" fill="#60A5FA" font-family="'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', Consolas, monospace" font-size="10.5" font-weight="700">Podman</text>
+    <text x="844" y="308" text-anchor="middle" fill="#94A3B8" font-family="'Inter', 'Segoe UI', 'Ubuntu', 'DejaVu Sans', Arial, sans-serif" font-size="10">rootless runtime</text>
+  </g>
+
+  <!-- Vertical Connectors to Host -->
+  <line x1="248" y1="350" x2="248" y2="386" stroke="#22D3EE" stroke-width="1.6" marker-end="url(#liArr_dark)" />
+  <line x1="712" y1="350" x2="712" y2="386" stroke="#22D3EE" stroke-width="1.6" marker-end="url(#liArr_dark)" />
+
+  <!-- BOTTOM: HOST KERNEL & LINUX-ESSENTIAL -->
+  <rect x="30" y="390" width="900" height="114" rx="12" fill="#111C33" stroke="#14B8A6" stroke-opacity="0.7" stroke-width="1.4" />
+  <text x="54" y="418" fill="#14B8A6" font-family="'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1">HOST OPERATING SYSTEM &amp; ENVIRONMENT (Linux-Essential)</text>
+
+  <rect x="54" y="432" width="276" height="54" rx="8" fill="#0B1324" stroke="#334155" stroke-width="1" />
+  <text x="192" y="456" text-anchor="middle" fill="#F8FAFC" font-family="'Inter', 'Segoe UI', 'Ubuntu', 'DejaVu Sans', Arial, sans-serif" font-size="13" font-weight="700">Linux Host Kernel</text>
+  <text x="192" y="474" text-anchor="middle" fill="#94A3B8" font-family="'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', Consolas, monospace" font-size="10">cgroups · namespaces · filesystem</text>
+
+  <rect x="346" y="432" width="276" height="54" rx="8" fill="#0B1324" stroke="#334155" stroke-width="1" />
+  <text x="484" y="456" text-anchor="middle" fill="#F8FAFC" font-family="'Inter', 'Segoe UI', 'Ubuntu', 'DejaVu Sans', Arial, sans-serif" font-size="13" font-weight="700">Dual-Boot &amp; Recovery</text>
+  <text x="484" y="474" text-anchor="middle" fill="#94A3B8" font-family="'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', Consolas, monospace" font-size="10">GRUB · partitions · Winboot</text>
+
+  <rect x="638" y="432" width="268" height="54" rx="8" fill="#0B1324" stroke="#334155" stroke-width="1" />
+  <text x="772" y="456" text-anchor="middle" fill="#F8FAFC" font-family="'Inter', 'Segoe UI', 'Ubuntu', 'DejaVu Sans', Arial, sans-serif" font-size="13" font-weight="700">System Setup &amp; Tooling</text>
+  <text x="772" y="474" text-anchor="middle" fill="#94A3B8" font-family="'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', Consolas, monospace" font-size="10">systemd · Arch Linux · Bash</text>
+</svg>
